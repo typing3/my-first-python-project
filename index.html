@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Python Learning Dashboard</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            margin: 0;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .header-card {
+            background: linear-gradient(135deg, #4285F4, #34A853);
+            color: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        h1 { margin: 0 0 10px 0; font-size: 32px; }
+        .section-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 25px;
+            text-align: left;
+            border-left: 8px solid #4285F4;
+        }
+        .section-card.datatype { border-left-color: #FBBC05; }
+        .section-card.syntax { border-left-color: #EA4335; }
+        
+        h2 { margin-top: 0; color: #222; display: flex; align-items: center; gap: 10px; }
+        h3 { color: #555; margin-bottom: 5px; }
+        p { color: #666; line-height: 1.6; margin-top: 5px; }
+        
+        code {
+            background-color: #272822;
+            color: #f8f8f2;
+            padding: 12px;
+            border-radius: 8px;
+            display: block;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 14px;
+            margin: 15px 0;
+            overflow-x: auto;
+        }
+        .badge {
+            background-color: #e8f0fe;
+            color: #1a73e8;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: bold;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- HEADER ZONE -->
+        <div class="header-card">
+            <h1>My Python Programming Journey 🚀</h1>
+            <p>Live Academic Dashboard • Tracking Core Computing Concepts & Logic</p>
+        </div>
+
+        <!-- VARIABLES SECTION -->
+        <div class="section-card">
+            <h2>📦 1. Variables (Memory Reference)</h2>
+            <span class="badge">Academic Definition</span>
+            <p>A symbolic name (an identifier) associated with a specific location in the computer's memory. It acts as a placeholder for a value that can be read, referenced, or modified over the runtime life of a program.</p>
+            
+            <h3>💻 Practical Implementation:</h3>
+            <code>player_name = "Alex"<br>player_score = 30</code>
+            <p><em>Logic: The computer allocates space in RAM, names the box, and initializes it with data.</em></p>
+        </div>
+
+        <!-- DATA TYPES SECTION -->
+        <div class="section-card datatype">
+            <h2>🗂️ 2. Data Types (Classification Constraints)</h2>
+            <span class="badge">Academic Definition</span>
+            <p>An explicit classification assigned to data that instructs the interpreter on how to manipulate that data. It dictates the memory allocation size and sets the rules for legal operations.</p>
+            
+            <h3>📋 Core Primitives Stored:</h3>
+            <p><strong>String (str):</strong> Text characters wrapped tightly in quotation marks.<br><code>current_game = "Google Cloud Arcade"</code></p>
+            <p><strong>Integer (int):</strong> Clean whole numbers used for math trackers and scores.<br><code>required_points = 50</code></p>
+            <p><strong>Boolean (bool):</strong> A simple logical evaluation switch consisting of either True or False.<br><code>is_july_active = False</code></p>
+        </div>
+
+        <!-- SYNTAX SECTION -->
+        <div class="section-card syntax">
+            <h2>✍️ 3. Syntax (Structural Framework)</h2>
+            <span class="badge">Academic Definition</span>
+            <p>The strict system of grammatical rules governing the correct combination of symbols, expressions, and keywords. Any violation stops the system parser instantly, resulting in a fatal SyntaxError.</p>
+            
+            <h3>📐 Semantic Indentation Rule:</h3>
+            <code>if player_score < required_points:<br>&nbsp;&nbsp;&nbsp;&nbsp;print("Keep practicing for the July Facilitator!")</code>
+            <p><em>Logic: The 4-space tab indentation is syntactically mandatory to show nesting blocks in Python.</em></p>
+        </div>
+
+    </div>
+
+</body>
+</html>
